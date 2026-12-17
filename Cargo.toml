@@ -1,0 +1,16 @@
+[package]
+name = "asciify"
+version = "0.1.0"
+edition = "2021"
+authors = ["Minho"]
+description = "Turn images and animated GIFs into ASCII, braille and ANSI art, with HTML/SVG export"
+license = "LicenseRef-Proprietary"
+repository = "https://github.com/Minho-Kr/asciify"
+publish = false
+
+[dependencies]
+anyhow = "1.0.105"
+clap = { version = "4.6.10", features = ["derive"] }
+crossterm = "0.29.0"
+ctrlc = "3.5.4"
+image = { version = "0.25.10", default-features = false, features = ["png", "jpeg", "gif", "bmp", "webp"] }
