@@ -87,4 +87,4 @@ $ asciify dance.gif --braille -w 60 -o dance.html --loop
 
 ## 라이선스
 
-Proprietary. All rights reserved. See LICENSE.
+[Apache License 2.0](LICENSE-APACHE)과 [MIT 라이선스](LICENSE-MIT) 중 원하는 쪽을 골라 쓸 수 있어요.

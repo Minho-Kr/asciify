@@ -4,7 +4,7 @@ version = "0.1.0"
 edition = "2021"
 authors = ["Minho"]
 description = "Turn images and animated GIFs into ASCII, braille and ANSI art, with HTML/SVG export"
-license = "LicenseRef-Proprietary"
+license = "MIT OR Apache-2.0"
 repository = "https://github.com/Minho-Kr/asciify"
 publish = false
 
